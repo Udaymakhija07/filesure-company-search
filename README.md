@@ -1,6 +1,6 @@
 # FileSure Company Search
 
-Live page: https://filesure-company-search-snowy.vercel.app
+Live page: https://filesure-company-search-1.vercel.app
 
 Client-side search over 600 fictional Indian company records (`public/companies.csv`), built so CAs, lawyers, and business owners can find the right legal entity even when names are mistyped, shortened, or duplicated.
 
